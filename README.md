@@ -23,6 +23,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/RihanaE/competitive-programming/tree/master/0014-longest-common-prefix) |
 | [0046-permutations](https://github.com/RihanaE/competitive-programming/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/RihanaE/competitive-programming/tree/master/0051-n-queens) |
 | [0074-search-a-2d-matrix](https://github.com/RihanaE/competitive-programming/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/RihanaE/competitive-programming/tree/master/0078-subsets) |
 | [0416-partition-equal-subset-sum](https://github.com/RihanaE/competitive-programming/tree/master/0416-partition-equal-subset-sum) |
@@ -236,6 +237,7 @@
 |  |
 | ------- |
 | [0046-permutations](https://github.com/RihanaE/competitive-programming/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/RihanaE/competitive-programming/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/RihanaE/competitive-programming/tree/master/0078-subsets) |
 | [0679-24-game](https://github.com/RihanaE/competitive-programming/tree/master/0679-24-game) |
 ## Simulation
@@ -268,4 +270,8 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RihanaE/competitive-programming/tree/master/3411-maximum-subarray-with-equal-products) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/RihanaE/competitive-programming/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
