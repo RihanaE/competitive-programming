@@ -31,6 +31,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/RihanaE/competitive-programming/tree/master/0215-kth-largest-element-in-an-array) |
 | [0416-partition-equal-subset-sum](https://github.com/RihanaE/competitive-programming/tree/master/0416-partition-equal-subset-sum) |
 | [0679-24-game](https://github.com/RihanaE/competitive-programming/tree/master/0679-24-game) |
+| [0704-binary-search](https://github.com/RihanaE/competitive-programming/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/RihanaE/competitive-programming/tree/master/0733-flood-fill) |
 | [0944-delete-columns-to-make-sorted](https://github.com/RihanaE/competitive-programming/tree/master/0944-delete-columns-to-make-sorted) |
 | [0969-pancake-sorting](https://github.com/RihanaE/competitive-programming/tree/master/0969-pancake-sorting) |
@@ -114,6 +115,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/RihanaE/competitive-programming/tree/master/0074-search-a-2d-matrix) |
+| [0704-binary-search](https://github.com/RihanaE/competitive-programming/tree/master/0704-binary-search) |
 | [1335-maximum-candies-allocated-to-k-children](https://github.com/RihanaE/competitive-programming/tree/master/1335-maximum-candies-allocated-to-k-children) |
 | [2614-maximum-count-of-positive-integer-and-negative-integer](https://github.com/RihanaE/competitive-programming/tree/master/2614-maximum-count-of-positive-integer-and-negative-integer) |
 | [2665-minimum-time-to-repair-cars](https://github.com/RihanaE/competitive-programming/tree/master/2665-minimum-time-to-repair-cars) |
