@@ -1,12 +1,24 @@
 class Solution:
-    def searchRange(self, nums: List[int], target: int) -> List[int]:
-        res = []
-        
-        if target in nums:
-            res.append(bisect_left(nums, target))
-            res.append(bisect_right(nums, target) - 1)
-            
-        else:
-            return [-1, -1]
+    def searchRange(self, nums: list[int], target: int) -> list[int]:
+        def find_bound(first):
+            left, right = 0, len(nums) - 1
+            result = -1
 
-        return res
+            while left <= right:
+                mid = left + (right - left) // 2
+
+                if nums[mid] < target:
+                    left = mid + 1
+                elif nums[mid] > target:
+                    right = mid - 1
+                else:
+                    result = mid
+
+                    if first:
+                        right = mid - 1
+                    else:
+                        left = mid + 1
+
+            return result
+
+        return [find_bound(True), find_bound(False)]
