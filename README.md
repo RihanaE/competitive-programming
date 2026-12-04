@@ -24,6 +24,7 @@
 | [0014-longest-common-prefix](https://github.com/RihanaE/competitive-programming/tree/master/0014-longest-common-prefix) |
 | [0046-permutations](https://github.com/RihanaE/competitive-programming/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/RihanaE/competitive-programming/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/RihanaE/competitive-programming/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/RihanaE/competitive-programming/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/RihanaE/competitive-programming/tree/master/0078-subsets) |
 | [0416-partition-equal-subset-sum](https://github.com/RihanaE/competitive-programming/tree/master/0416-partition-equal-subset-sum) |
@@ -157,6 +158,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/RihanaE/competitive-programming/tree/master/0053-maximum-subarray) |
 | [0416-partition-equal-subset-sum](https://github.com/RihanaE/competitive-programming/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/RihanaE/competitive-programming/tree/master/0509-fibonacci-number) |
 | [0867-new-21-game](https://github.com/RihanaE/competitive-programming/tree/master/0867-new-21-game) |
@@ -274,4 +276,8 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/RihanaE/competitive-programming/tree/master/0051-n-queens) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/RihanaE/competitive-programming/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
