@@ -1,14 +1,19 @@
 class Solution:
-    def sortColors(self, nums: List[int]) -> None:
+    def sortColors(self, nums: list[int]) -> None:
         """
         Do not return anything, modify nums in-place instead.
         """
-        flag = False
-        for i in range(len(nums)):
-            for j in range(1, len(nums)):
-                if nums[j - 1] > nums[j]:
-                    nums[j - 1],  nums[j] = nums[j], nums[j - 1]
-                    flag = True
-                    
-            if flag == False:
-                break
+        low = mid = 0
+        high = len(nums) - 1
+
+        while mid <= high:
+            if nums[mid] == 0:
+                nums[low], nums[mid] = nums[mid], nums[low]
+                low += 1
+                mid += 1
+            elif nums[mid] == 1:
+                mid += 1
+            else:
+                nums[mid], nums[high] = nums[high], nums[mid]
+                high -= 1
+                # Examine the value swapped into mid next.
