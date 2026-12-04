@@ -27,6 +27,7 @@
 | [0053-maximum-subarray](https://github.com/RihanaE/competitive-programming/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/RihanaE/competitive-programming/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/RihanaE/competitive-programming/tree/master/0078-subsets) |
+| [0169-majority-element](https://github.com/RihanaE/competitive-programming/tree/master/0169-majority-element) |
 | [0416-partition-equal-subset-sum](https://github.com/RihanaE/competitive-programming/tree/master/0416-partition-equal-subset-sum) |
 | [0679-24-game](https://github.com/RihanaE/competitive-programming/tree/master/0679-24-game) |
 | [0733-flood-fill](https://github.com/RihanaE/competitive-programming/tree/master/0733-flood-fill) |
@@ -61,6 +62,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/RihanaE/competitive-programming/tree/master/0169-majority-element) |
 | [0768-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0768-partition-labels) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/RihanaE/competitive-programming/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1460-number-of-substrings-containing-all-three-characters](https://github.com/RihanaE/competitive-programming/tree/master/1460-number-of-substrings-containing-all-three-characters) |
@@ -118,6 +120,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/RihanaE/competitive-programming/tree/master/0169-majority-element) |
 | [2308-divide-array-into-equal-pairs](https://github.com/RihanaE/competitive-programming/tree/master/2308-divide-array-into-equal-pairs) |
 | [2614-maximum-count-of-positive-integer-and-negative-integer](https://github.com/RihanaE/competitive-programming/tree/master/2614-maximum-count-of-positive-integer-and-negative-integer) |
 ## Prefix Sum
@@ -172,6 +175,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/RihanaE/competitive-programming/tree/master/0169-majority-element) |
 | [0969-pancake-sorting](https://github.com/RihanaE/competitive-programming/tree/master/0969-pancake-sorting) |
 | [2160-minimum-operations-to-make-a-uni-value-grid](https://github.com/RihanaE/competitive-programming/tree/master/2160-minimum-operations-to-make-a-uni-value-grid) |
 | [2588-maximum-number-of-points-from-grid-queries](https://github.com/RihanaE/competitive-programming/tree/master/2588-maximum-number-of-points-from-grid-queries) |
@@ -280,4 +284,9 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/RihanaE/competitive-programming/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/RihanaE/competitive-programming/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/RihanaE/competitive-programming/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
