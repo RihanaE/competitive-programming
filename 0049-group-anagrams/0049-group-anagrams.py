@@ -1,22 +1,18 @@
 class Solution:
-    def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
-        store = []
-        for i in range(len(strs)):
-            store.append([sorted(strs[i]), i])
-            
-        store.sort()
-            
-        ans = []
-        pointer = 0
-        
-        while pointer < len(strs):
-            temp = [strs[store[pointer][1]]]
-            pointer += 1
-            
-            while pointer < len(strs) and store[pointer][0] == store[pointer - 1][0]:
-                temp.append(strs[store[pointer][1]])
-                pointer += 1
-                
-            ans.append(temp)
-            
-        return ans
+    def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
+        groups = {}
+
+        for word in strs:
+            counts = [0] * 26
+
+            for char in word:
+                counts[ord(char) - ord("a")] += 1
+
+            key = tuple(counts)
+
+            if key not in groups:
+                groups[key] = []
+
+            groups[key].append(word)
+
+        return list(groups.values())
