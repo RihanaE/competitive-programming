@@ -38,6 +38,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/RihanaE/competitive-programming/tree/master/0416-partition-equal-subset-sum) |
 | [0679-24-game](https://github.com/RihanaE/competitive-programming/tree/master/0679-24-game) |
 | [0704-binary-search](https://github.com/RihanaE/competitive-programming/tree/master/0704-binary-search) |
+| [0706-design-hashmap](https://github.com/RihanaE/competitive-programming/tree/master/0706-design-hashmap) |
 | [0733-flood-fill](https://github.com/RihanaE/competitive-programming/tree/master/0733-flood-fill) |
 | [0944-delete-columns-to-make-sorted](https://github.com/RihanaE/competitive-programming/tree/master/0944-delete-columns-to-make-sorted) |
 | [0969-pancake-sorting](https://github.com/RihanaE/competitive-programming/tree/master/0969-pancake-sorting) |
@@ -73,6 +74,7 @@
 | [0049-group-anagrams](https://github.com/RihanaE/competitive-programming/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/RihanaE/competitive-programming/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/RihanaE/competitive-programming/tree/master/0169-majority-element) |
+| [0706-design-hashmap](https://github.com/RihanaE/competitive-programming/tree/master/0706-design-hashmap) |
 | [0768-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0768-partition-labels) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/RihanaE/competitive-programming/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1460-number-of-substrings-containing-all-three-characters](https://github.com/RihanaE/competitive-programming/tree/master/1460-number-of-substrings-containing-all-three-characters) |
@@ -290,6 +292,7 @@
 ## Design
 |  |
 | ------- |
+| [0706-design-hashmap](https://github.com/RihanaE/competitive-programming/tree/master/0706-design-hashmap) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RihanaE/competitive-programming/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -318,6 +321,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/RihanaE/competitive-programming/tree/master/0023-merge-k-sorted-lists) |
+| [0706-design-hashmap](https://github.com/RihanaE/competitive-programming/tree/master/0706-design-hashmap) |
 ## Merge Sort
 |  |
 | ------- |
@@ -343,4 +347,8 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/RihanaE/competitive-programming/tree/master/0128-longest-consecutive-sequence) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/RihanaE/competitive-programming/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
