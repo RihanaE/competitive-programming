@@ -79,6 +79,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/RihanaE/competitive-programming/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/RihanaE/competitive-programming/tree/master/0169-majority-element) |
 | [0706-design-hashmap](https://github.com/RihanaE/competitive-programming/tree/master/0706-design-hashmap) |
+| [0763-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0763-partition-labels) |
 | [0768-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0768-partition-labels) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/RihanaE/competitive-programming/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1460-number-of-substrings-containing-all-three-characters](https://github.com/RihanaE/competitive-programming/tree/master/1460-number-of-substrings-containing-all-three-characters) |
@@ -108,6 +109,7 @@
 | [0014-longest-common-prefix](https://github.com/RihanaE/competitive-programming/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/RihanaE/competitive-programming/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/RihanaE/competitive-programming/tree/master/0125-valid-palindrome) |
+| [0763-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0763-partition-labels) |
 | [0768-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0768-partition-labels) |
 | [0944-delete-columns-to-make-sorted](https://github.com/RihanaE/competitive-programming/tree/master/0944-delete-columns-to-make-sorted) |
 | [1460-number-of-substrings-containing-all-three-characters](https://github.com/RihanaE/competitive-programming/tree/master/1460-number-of-substrings-containing-all-three-characters) |
@@ -219,6 +221,7 @@
 | [0075-sort-colors](https://github.com/RihanaE/competitive-programming/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/RihanaE/competitive-programming/tree/master/0125-valid-palindrome) |
 | [0455-assign-cookies](https://github.com/RihanaE/competitive-programming/tree/master/0455-assign-cookies) |
+| [0763-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0763-partition-labels) |
 | [0768-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0768-partition-labels) |
 | [0969-pancake-sorting](https://github.com/RihanaE/competitive-programming/tree/master/0969-pancake-sorting) |
 | [2588-maximum-number-of-points-from-grid-queries](https://github.com/RihanaE/competitive-programming/tree/master/2588-maximum-number-of-points-from-grid-queries) |
@@ -247,6 +250,7 @@
 | [0134-gas-station](https://github.com/RihanaE/competitive-programming/tree/master/0134-gas-station) |
 | [0435-non-overlapping-intervals](https://github.com/RihanaE/competitive-programming/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/RihanaE/competitive-programming/tree/master/0455-assign-cookies) |
+| [0763-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0763-partition-labels) |
 | [0768-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0768-partition-labels) |
 | [0969-pancake-sorting](https://github.com/RihanaE/competitive-programming/tree/master/0969-pancake-sorting) |
 | [1448-maximum-69-number](https://github.com/RihanaE/competitive-programming/tree/master/1448-maximum-69-number) |
