@@ -25,6 +25,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/RihanaE/competitive-programming/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/RihanaE/competitive-programming/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0046-permutations](https://github.com/RihanaE/competitive-programming/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/RihanaE/competitive-programming/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/RihanaE/competitive-programming/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/RihanaE/competitive-programming/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/RihanaE/competitive-programming/tree/master/0056-merge-intervals) |
@@ -68,6 +69,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/RihanaE/competitive-programming/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/RihanaE/competitive-programming/tree/master/0169-majority-element) |
 | [0768-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0768-partition-labels) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/RihanaE/competitive-programming/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
@@ -96,6 +98,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/RihanaE/competitive-programming/tree/master/0014-longest-common-prefix) |
+| [0049-group-anagrams](https://github.com/RihanaE/competitive-programming/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/RihanaE/competitive-programming/tree/master/0125-valid-palindrome) |
 | [0768-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0768-partition-labels) |
 | [0944-delete-columns-to-make-sorted](https://github.com/RihanaE/competitive-programming/tree/master/0944-delete-columns-to-make-sorted) |
@@ -185,6 +188,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/RihanaE/competitive-programming/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/RihanaE/competitive-programming/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/RihanaE/competitive-programming/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/RihanaE/competitive-programming/tree/master/0169-majority-element) |
