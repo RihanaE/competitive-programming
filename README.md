@@ -28,6 +28,7 @@
 | [0049-group-anagrams](https://github.com/RihanaE/competitive-programming/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/RihanaE/competitive-programming/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/RihanaE/competitive-programming/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/RihanaE/competitive-programming/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/RihanaE/competitive-programming/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/RihanaE/competitive-programming/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/RihanaE/competitive-programming/tree/master/0075-sort-colors) |
@@ -180,6 +181,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/RihanaE/competitive-programming/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/RihanaE/competitive-programming/tree/master/0055-jump-game) |
 | [0416-partition-equal-subset-sum](https://github.com/RihanaE/competitive-programming/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/RihanaE/competitive-programming/tree/master/0509-fibonacci-number) |
 | [0867-new-21-game](https://github.com/RihanaE/competitive-programming/tree/master/0867-new-21-game) |
@@ -237,6 +239,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/RihanaE/competitive-programming/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/RihanaE/competitive-programming/tree/master/0455-assign-cookies) |
 | [0768-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0768-partition-labels) |
 | [0969-pancake-sorting](https://github.com/RihanaE/competitive-programming/tree/master/0969-pancake-sorting) |
