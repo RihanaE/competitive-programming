@@ -34,6 +34,7 @@
 | [0075-sort-colors](https://github.com/RihanaE/competitive-programming/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/RihanaE/competitive-programming/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/RihanaE/competitive-programming/tree/master/0128-longest-consecutive-sequence) |
+| [0134-gas-station](https://github.com/RihanaE/competitive-programming/tree/master/0134-gas-station) |
 | [0169-majority-element](https://github.com/RihanaE/competitive-programming/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RihanaE/competitive-programming/tree/master/0215-kth-largest-element-in-an-array) |
 | [0416-partition-equal-subset-sum](https://github.com/RihanaE/competitive-programming/tree/master/0416-partition-equal-subset-sum) |
@@ -243,6 +244,7 @@
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/RihanaE/competitive-programming/tree/master/0055-jump-game) |
+| [0134-gas-station](https://github.com/RihanaE/competitive-programming/tree/master/0134-gas-station) |
 | [0435-non-overlapping-intervals](https://github.com/RihanaE/competitive-programming/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/RihanaE/competitive-programming/tree/master/0455-assign-cookies) |
 | [0768-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0768-partition-labels) |
