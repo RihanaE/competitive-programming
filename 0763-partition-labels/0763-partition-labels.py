@@ -1,32 +1,17 @@
 class Solution:
-    def partitionLabels(self, s: str) -> List[int]:
-        store = {}
-        res = []
+    def partitionLabels(self, s: str) -> list[int]:
         
-        for ind, val in enumerate(s):
-            store[val] = ind
-            
-        left_pointer = 0
-        right_pointer = store[s[0]]
+        last = {char: i for i, char in enumerate(s)}
+
+        result = []
         start = 0
-        
-        while right_pointer < len(s) and left_pointer < len(s):
-            if store[s[left_pointer]] <= right_pointer and left_pointer == right_pointer:
-                res.append(right_pointer - start + 1)
-                if left_pointer < len(s) - 1:
-                    right_pointer = store[s[left_pointer + 1]]
-                    start = left_pointer + 1
-                    
-                left_pointer += 1
-                
-             
-            
-            elif store[s[left_pointer]] <= right_pointer and left_pointer < right_pointer:
-                left_pointer += 1
-                
-            else:
-                right_pointer = store[s[left_pointer]]
-                left_pointer += 1
-                
-                
-        return res
+        end = 0
+
+        for i, char in enumerate(s):
+            end = max(end, last[char])
+
+            if i == end:
+                result.append(end - start + 1)
+                start = i + 1
+
+        return result
