@@ -27,6 +27,7 @@
 | [0046-permutations](https://github.com/RihanaE/competitive-programming/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/RihanaE/competitive-programming/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/RihanaE/competitive-programming/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/RihanaE/competitive-programming/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/RihanaE/competitive-programming/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/RihanaE/competitive-programming/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/RihanaE/competitive-programming/tree/master/0078-subsets) |
@@ -184,6 +185,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/RihanaE/competitive-programming/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/RihanaE/competitive-programming/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/RihanaE/competitive-programming/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RihanaE/competitive-programming/tree/master/0215-kth-largest-element-in-an-array) |
@@ -325,6 +327,7 @@
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/RihanaE/competitive-programming/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/RihanaE/competitive-programming/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
