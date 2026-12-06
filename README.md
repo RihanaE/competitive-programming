@@ -36,6 +36,7 @@
 | [0169-majority-element](https://github.com/RihanaE/competitive-programming/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RihanaE/competitive-programming/tree/master/0215-kth-largest-element-in-an-array) |
 | [0416-partition-equal-subset-sum](https://github.com/RihanaE/competitive-programming/tree/master/0416-partition-equal-subset-sum) |
+| [0455-assign-cookies](https://github.com/RihanaE/competitive-programming/tree/master/0455-assign-cookies) |
 | [0679-24-game](https://github.com/RihanaE/competitive-programming/tree/master/0679-24-game) |
 | [0704-binary-search](https://github.com/RihanaE/competitive-programming/tree/master/0704-binary-search) |
 | [0706-design-hashmap](https://github.com/RihanaE/competitive-programming/tree/master/0706-design-hashmap) |
@@ -197,6 +198,7 @@
 | [0075-sort-colors](https://github.com/RihanaE/competitive-programming/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/RihanaE/competitive-programming/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RihanaE/competitive-programming/tree/master/0215-kth-largest-element-in-an-array) |
+| [0455-assign-cookies](https://github.com/RihanaE/competitive-programming/tree/master/0455-assign-cookies) |
 | [0969-pancake-sorting](https://github.com/RihanaE/competitive-programming/tree/master/0969-pancake-sorting) |
 | [2160-minimum-operations-to-make-a-uni-value-grid](https://github.com/RihanaE/competitive-programming/tree/master/2160-minimum-operations-to-make-a-uni-value-grid) |
 | [2588-maximum-number-of-points-from-grid-queries](https://github.com/RihanaE/competitive-programming/tree/master/2588-maximum-number-of-points-from-grid-queries) |
@@ -210,6 +212,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/RihanaE/competitive-programming/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/RihanaE/competitive-programming/tree/master/0125-valid-palindrome) |
+| [0455-assign-cookies](https://github.com/RihanaE/competitive-programming/tree/master/0455-assign-cookies) |
 | [0768-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0768-partition-labels) |
 | [0969-pancake-sorting](https://github.com/RihanaE/competitive-programming/tree/master/0969-pancake-sorting) |
 | [2588-maximum-number-of-points-from-grid-queries](https://github.com/RihanaE/competitive-programming/tree/master/2588-maximum-number-of-points-from-grid-queries) |
@@ -234,6 +237,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/RihanaE/competitive-programming/tree/master/0455-assign-cookies) |
 | [0768-partition-labels](https://github.com/RihanaE/competitive-programming/tree/master/0768-partition-labels) |
 | [0969-pancake-sorting](https://github.com/RihanaE/competitive-programming/tree/master/0969-pancake-sorting) |
 | [1448-maximum-69-number](https://github.com/RihanaE/competitive-programming/tree/master/1448-maximum-69-number) |
@@ -339,6 +343,7 @@
 | ------- |
 | [0056-merge-intervals](https://github.com/RihanaE/competitive-programming/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/RihanaE/competitive-programming/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/RihanaE/competitive-programming/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
