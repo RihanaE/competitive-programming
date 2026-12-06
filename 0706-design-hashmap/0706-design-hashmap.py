@@ -1,21 +1,32 @@
 class MyHashMap:
 
     def __init__(self):
-        self.diction = [None] * ((10 ** 6) + 1)
+        self.size = 1009
+        self.buckets = [[] for _ in range(self.size)]
 
     def put(self, key: int, value: int) -> None:
-        self.diction[key] = value
+        bucket = self.buckets[key % self.size]
+
+        for pair in bucket:
+            if pair[0] == key:
+                pair[1] = value
+                return
+
+        bucket.append([key, value])
 
     def get(self, key: int) -> int:
-        if self.diction[key] != None:
-            return self.diction[key]
+        bucket = self.buckets[key % self.size]
+
+        for stored_key, value in bucket:
+            if stored_key == key:
+                return value
+
         return -1
 
     def remove(self, key: int) -> None:
-        self.diction[key] = None
+        bucket = self.buckets[key % self.size]
 
-# Your MyHashMap object will be instantiated and called as such:
-# obj = MyHashMap()
-# obj.put(key,value)
-# param_2 = obj.get(key)
-# obj.remove(key)
+        for i, pair in enumerate(bucket):
+            if pair[0] == key:
+                bucket.pop(i)
+                return
